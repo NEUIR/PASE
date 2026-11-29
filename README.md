@@ -1,6 +1,7 @@
 # PASE: Program-Aided Patchable Skill Evolution
 
 [![Paper](https://img.shields.io/badge/Paper-ArXiv-red)](https://arxiv.org/abs/2611.14019)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Source code for our paper :
 **PASE: Program-Aided Patchable Skill Evolution** ([arXiv](https://arxiv.org/abs/2611.14019))
