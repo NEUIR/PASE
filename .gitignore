@@ -1,0 +1,21 @@
+# Local config (contains endpoint / API key)
+config.yaml
+
+# Runtime outputs
+output/
+tmp/
+workspace/
+state/
+vllm.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,4 @@
+# LibreOffice Calc is an optional system dependency for --recalc.
+numpy
+openpyxl
+tqdm

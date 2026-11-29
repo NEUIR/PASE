@@ -1,0 +1,10 @@
+llm:
+  model: local-model
+  base_url: http://localhost:8019/v1
+  api_key: EMPTY
+  max_tokens: 32768
+  timeout: 600
+  concurrency: 1
+  enable_thinking: false
+max_turns: 30
+exec_concurrency: 1

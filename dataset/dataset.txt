@@ -1,0 +1,4 @@
+spreadsheetbench	https://huggingface.co/datasets/KAKA22/SpreadsheetBench
+domain-spreadsheet	https://huggingface.co/datasets/Spreadsheet-RL/Spreadsheet-RL
+wikitq	https://github.com/ppasupat/WikiTableQuestions
+hitab	https://github.com/microsoft/HiTab
